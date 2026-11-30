@@ -60,6 +60,7 @@ Frameworks and runtime environments for building, orchestrating, executing, and 
 - [smolagents](https://github.com/huggingface/smolagents) - Lightweight framework for agents that use tools and execute code.
 - [Haystack](https://github.com/deepset-ai/haystack) - Modular framework for retrieval, agentic pipelines, and language-model applications.
 - [Mastra](https://github.com/mastra-ai/mastra) - TypeScript framework for agents, workflows, memory, and evaluation; check component-level licensing.
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Open-source (Apache-2.0) control plane for AI agents that records every conversation, tool call, log and cost, and runs agent runtimes like Hermes and OpenClaw on your own Kubernetes cluster with Helm.
 
 ### AI Coding Tools & Harnesses
 
