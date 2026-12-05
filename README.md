@@ -192,6 +192,8 @@ Tutorials and approachable examples for learning, experimentation, and reference
 - [Bonsai](https://github.com/jax-ml/bonsai) - Minimal JAX implementations of vision and language models for education and research.
 
 ---
+
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - A structured drawing protocol, static whiteboard lesson player and model-comparison reference with replayable outputs; new lesson generation requires API keys.
 ## Other Awesome Lists
 
 - [Awesome Jupyter AI](https://github.com/openteams-ai/awesome-jupyter-ai) - Everything AI inside Jupyter: from inline coding assistants to agents that run your notebooks for you. Curated by the same team.
