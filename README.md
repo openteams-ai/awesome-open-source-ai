@@ -71,6 +71,7 @@ Coding agents, IDE integrations, automated code review, debugging, testing, and 
 - [goose](https://github.com/block/goose) - Extensible agent for coding and automation with tool integrations, including MCP.
 - [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent/) - Research-oriented agent harness for resolving software repository issues.
 - [Pi](https://github.com/badlogic/pi-mono) - Minimal, extensible terminal-based coding agent with multi-provider LLM support, customizable tools, and extensions.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Train & Optimize
 
