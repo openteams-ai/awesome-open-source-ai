@@ -135,6 +135,7 @@ Platforms and orchestration tools for packaging, deploying, serving, and operati
 - [Kubeflow](kubeflow.org) - Kubernetes-native machine learning platform and ecosystem.
 - [KServe](https://github.com/kserve/kserve) - Kubernetes-based inference serving platform.
 - [Nebari Infrastructure Core (NIC)](https://github.com/nebari-dev/nebari-infrastructure-core) - Composable Kubernetes infrastructure for AI/ML workflows using OpenTofu and GitOps tooling.
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed, self-hosted AI API gateway written in Go (Kratos) and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, rate limits, and prepaid usage billing.
 
 ## Secure & Verify
 
