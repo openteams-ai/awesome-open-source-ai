@@ -192,6 +192,8 @@ Tutorials and approachable examples for learning, experimentation, and reference
 - [Bonsai](https://github.com/jax-ml/bonsai) - Minimal JAX implementations of vision and language models for education and research.
 
 ---
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - A tutor skill with a table-driven permission registry, Python action dispatcher and scripted behavior benchmark; includes a self-hosted chapter-path app, with API keys required for own-material generation.
 ## Other Awesome Lists
 
 - [Awesome Jupyter AI](https://github.com/openteams-ai/awesome-jupyter-ai) - Everything AI inside Jupyter: from inline coding assistants to agents that run your notebooks for you. Curated by the same team.
