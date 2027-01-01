@@ -171,6 +171,7 @@ Tools for validating model quality, retrieval quality, AI application behavior, 
 - [Ragas](https://github.com/explodinggradients/ragas) - Evaluation framework for RAG and other LLM application workflows.
 - [Lighteval](https://github.com/huggingface/lighteval) - Language-model evaluation toolkit supporting tasks, metrics, and multiple backends.
 - [CheckMAITE](https://github.com/openteams-ai/checkmaite) - Open-source toolkit for testing and evaluating AI systems.
+- [abstainkit](https://github.com/freeknowledge2/abstainkit) - A NumPy-only Python library for classifier calibration, confidence-based abstention, and Mahalanobis-based out-of-distribution detection.
 
 ### Benchmark Suites
 
